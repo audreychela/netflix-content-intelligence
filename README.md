@@ -11,23 +11,22 @@ Explore the deployed application:
 
 # Project Objectives
 
-1.Explore the Netflix dataset.
+1. Explore the Netflix dataset.
 
-2.Clean and prepare the data.
+2. Clean and prepare the data.
 
-3.Analyze content types, genres, release years, and other features.
+3. Analyze content types, genres, release years, and other features.
 
-4.Perform statistical analysis where appropriate.
+4. Perform statistical analysis where appropriate.
 
-5.Build and evaluate a content-based recommendation system.
+5. Build and evaluate a content-based recommendation system.
 
-6.Investigate suitable machine learning prediction tasks.
+6. Investigate suitable machine learning prediction tasks.
 
-7.Develop an interactive application using Streamlit.
+7. Develop an interactive application using Streamlit.
+
 Dataset
-
 Source: Netflix Movies and TV Shows Dataset
-
 The dataset will be inspected before analysis and modelling.
 
 Tools
