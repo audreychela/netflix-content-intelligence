@@ -48,5 +48,10 @@ Git and GitHub
 
 Streamlit
 
-# Project Status.
-Currently setting up the project and preparing for data understanding.
+# Project Status
+
+- The project has progressed through data preparation, exploratory analysis, and development of a content-based recommendation system.
+
+- The interactive Streamlit application has been developed and successfully deployed.
+
+- The application recommends similar Netflix titles using genre and description similarity.
