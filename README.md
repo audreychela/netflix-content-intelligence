@@ -11,19 +11,19 @@ Explore the deployed application:
 
 # Project Objectives
 
-Explore the Netflix dataset.
+1.Explore the Netflix dataset.
 
-Clean and prepare the data.
+2.Clean and prepare the data.
 
-Analyze content types, genres, release years, and other features.
+3.Analyze content types, genres, release years, and other features.
 
-Perform statistical analysis where appropriate.
+4.Perform statistical analysis where appropriate.
 
-Build and evaluate a content-based recommendation system.
+5.Build and evaluate a content-based recommendation system.
 
-Investigate suitable machine learning prediction tasks.
+6.Investigate suitable machine learning prediction tasks.
 
-Develop an interactive application using Streamlit.
+7.Develop an interactive application using Streamlit.
 Dataset
 
 Source: Netflix Movies and TV Shows Dataset
@@ -32,21 +32,21 @@ The dataset will be inspected before analysis and modelling.
 
 Tools
 
-Python
+- Python
 
-pandas and NumPy
+- pandas and NumPy
 
-Matplotlib and Seaborn
+- Matplotlib and Seaborn
 
-SciPy
+- SciPy
 
-scikit-learn
+- scikit-learn
 
-Jupyter Notebook
+- Jupyter Notebook
 
-Git and GitHub
+- Git and GitHub
 
-Streamlit
+- Streamlit
 
 # Project Status
 
