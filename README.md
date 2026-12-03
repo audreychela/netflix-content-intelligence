@@ -1,9 +1,13 @@
-
 # Netflix Content Analysis and Recommendation System
 
 # Project Overview
 
 This project uses data science techniques to explore Netflix movies and TV shows and investigate how machine learning can recommend similar titles.
+## Live Demo
+
+Explore the deployed application:
+
+[Launch Netflix Discovery](https://netflix-content-intelligence-v4lnknkwbpomzerztovuyj.streamlit.app/)
 
 # Project Objectives
 
