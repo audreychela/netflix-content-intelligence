@@ -33,13 +33,13 @@ The dataset will be inspected before analysis and modelling.
 
 - Python
 
-- pandas and NumPy
+- Pandas and NumPy
 
 - Matplotlib and Seaborn
 
 - SciPy
 
-- scikit-learn
+- Scikit-learn
 
 - Jupyter Notebook
 
